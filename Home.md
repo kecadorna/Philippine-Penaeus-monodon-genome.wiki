@@ -8,3 +8,6 @@ A schematic diagram for the generation a higher-quality assembly using de novo, 
 
 A schematic diagram of the genome annotation pipeline. 
 
+![gwas](https://user-images.githubusercontent.com/62411774/169051584-6a15567f-8a6d-42c4-8920-e484398efe64.jpg)
+
+A schematic diagram of the SNP- and CNV-trait association analysis.
